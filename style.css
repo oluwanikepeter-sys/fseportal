@@ -17,6 +17,7 @@ body {
     color: white;
     position: relative;
     gap: 15px;
+    font-size: 20px;
 }
 
 .navbar h1 {
@@ -31,6 +32,7 @@ body {
     color: white;
     text-decoration: none;
     font-weight: bold;
+    font-size: xx-large;
 }
 
 .navbar a:hover {
